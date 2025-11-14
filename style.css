@@ -1,0 +1,284 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nav-main{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px 10px 10px 10px;
+    background-color: black;
+    color: white;
+    font-size: 14px;
+}
+.nav-list{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+#logo-apple{
+    width: 20px;
+    height: auto;
+}
+#logo-search{
+    width: 20px;
+    height: auto;
+}
+
+#logo-cart{
+    width: 20px;
+    height: auto;
+    
+}
+.main-content{
+    background-color:#1d1d1f;
+    height: auto;
+    color: white;
+    font-size: 7px;
+    text-align: center;
+    padding: 15px;
+}
+.hero-section{
+    background-image: url("./images/hero.jpg");
+    height: 550px;
+    background-size: cover;
+    background-position: center;
+}
+.hero-text{
+    color: white;
+    text-align: center;
+    padding-top: 30px;
+    font-size: 30px;
+}
+.hero-buttons{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+.btn-learn{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #0071e3;
+    color: white;
+}
+.btn-buy{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: black;
+    color: #0071e3;
+    border: 1px solid #0071e3;
+}
+.btn-buy:hover{
+    background-color: #0071e3;
+    color: white;
+}
+.hero-section-iphone-air{
+    background-image: url("./images/hero_iphone_air__0gxyavihpiqu_mediumtall.jpg");
+    height: 550px;
+    background-size: cover;
+    background-position: center;
+    padding-top: 20px;
+    margin-top: 10px;
+}
+.hero-thinnest{
+    color: black;
+    text-align: center;
+    padding-top: 30px;
+    font-size: 30px;
+}
+.hero-buttons-iphone-air{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+.btn-buy-iphone-air{
+    padding: 10px 20px;
+    border: #0071e3 solid 1px;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color:transparent;
+    color: #0071e3;
+}
+.btn-buy-iphone-air:hover{
+    background-color: #0071e3;
+    color: white;
+}
+.hero-section-ipad-air{
+    background-image: url("./images/hero_ipad_air_avail__c34ycq52exg2_large_2x.jpg");
+    height: 550px;
+    background-size: cover;
+    background-position: center;
+    padding-top: 20px;
+    margin-top: 10px;
+}
+.hero-ipad-air-img{
+    color: black;
+    text-align: center;
+    padding-top: 30px;
+    font-size: 30px;
+}
+#logo-ipad-air{
+    width: 200px;
+    height: auto;
+    margin-top: 20px;
+
+}
+.hero-buttons-ipad-air{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+.btn-buy-ipad-air{
+    padding: 10px 20px;
+    border: #0071e3 solid 1px;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color:transparent;
+    color: #0071e3;
+}
+.btn-buy-ipad-air:hover{
+    background-color: #0071e3;
+    color: white;
+}
+.hero-section-card-left-parent{
+    background-image: url("./images/promo_airpodspro_3__f6xmza7bglei_large_2x.jpg");
+    height: 550px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    padding-top: 20px;
+    margin-top: 10px;
+
+}
+.hero-section-left-card{
+    color: black;
+    text-align: center;
+    padding-top: 30px;
+    font-size: 22px;
+
+}
+.hero-buttons-left-card{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 18px;
+}
+.hero-section-cards-main{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.hero-section-card-right-parent{
+    background-image: url("./images/promo_apple_watch_series_11__b63hxviqvonm_large_2x.jpg");
+    height: 550px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    padding-top: 20px;
+    margin-top: 10px;
+}
+.hero-section-cards-main{
+    display: flex;
+    justify-content: center;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.logo-series{
+     width: 200px;
+    height: auto;
+    margin-top: 20px;
+
+}
+.hero-section-right-card{
+    color: black;
+    text-align: center;
+    padding-top: 30px;
+    font-size: 23px;
+}
+.hero-section-card-row2-left-parent{
+   background-image: url("./images/promo_ipad_pro__c529dk533k4m_large_2x.jpg");
+    height: 550px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    padding-top: 20px;
+    margin-top: 10px;
+}
+.hero-section-row2-left-card{
+    color: white;
+    text-align: center;
+    padding-top: 30px;
+    font-size: 22px;
+
+}
+.hero-section-card-row2-right-parent{
+    background-image: url("./images/promo_macbook_pro_m5__gnwzdhijhm6a_large_2x.jpg");
+    height: 550px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    padding-top: 20px;
+    margin-top: 10px;
+}
+.hero-section-row2-right-card{
+    color: white;
+    text-align: center;
+    padding-top: 30px;
+    font-size: 23px;
+}
+.hero-section-card-row3-left-parent{
+    background-image: url("./images/iphone-trending.jpg");
+    height: 550px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    padding-top: 20px;
+    margin-top: 10px;
+}
+.hero-section-card-row3-right-parent{
+    background-image: url("./images/card.jpg");
+    height: 550px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    padding-top: 20px;
+    margin-top: 10px;
+}
+.hero-section-row3-left-card{
+    color: black;
+    text-align: center;
+    padding-top: 30px;
+    font-size: 22px;
+
+}
+#logo-trade{
+    width: 150px;
+    height: auto;
+    margin-top: 20px;
+
+}
+#logo-card{
+    width: 100px;
+    height: auto;
+    margin-top: 20px;
+
+}
+.hero-section-row3-right-card{
+    color: black;
+    text-align: center;
+    padding-top: 30px;
+    font-size: 23px;
+}
